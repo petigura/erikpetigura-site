@@ -1,0 +1,9 @@
+{% assign p = include.p %}
+<article class="person">
+  {% if p.photo %}<img src="{{ p.photo | relative_url }}" alt="{{ p.name | escape }}" loading="lazy">{% endif %}
+  <div>
+    <h3>{{ p.name }}</h3>
+    <p class="role">{{ p.role }}</p>
+    <p>{{ p.bio }}{% if p.website %} <a href="{{ p.website }}">{{ p.website_label | default: "Website" }}</a>{% endif %}</p>
+  </div>
+</article>

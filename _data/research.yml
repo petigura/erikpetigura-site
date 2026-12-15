@@ -1,0 +1,20 @@
+# The four research areas shown on the home page and the Research page.
+- title: Exoplanet Demographics
+  url: /exoplanet-demographics/
+  image: /assets/img/707831302e5d.jpg
+  summary: You can learn a lot by counting. How common are planets like Earth, and what patterns does the planet population hold?
+
+- title: Exoplanet Composition
+  url: /exoplanet-composition/
+  image: /assets/img/f8edde85e989.jpg
+  summary: Nature makes planets unlike anything in the Solar System, such as the "sub-Saturns." What are they made of?
+
+- title: Precision Stellar Astrophysics
+  url: /stellar-astrophysics/
+  image: /assets/img/c9b009778c58.jpg
+  summary: Know thy star, know thy planet. Better stellar properties reveal new features in the planet population.
+
+- title: "K2: Kepler's Second Mission"
+  url: /k2-science/
+  image: /assets/img/d1b75ccf91f9.jpg
+  summary: Finding and characterizing planets around bright stars across the ecliptic plane.

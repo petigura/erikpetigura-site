@@ -1,0 +1,17 @@
+---
+title: Group
+permalink: /group/
+---
+{% comment %} Group members come from _data/group.yml. Edit that file, not this one. {% endcomment %}
+{% assign current = site.data.group | where: "current", true %}
+{% assign former = site.data.group | where: "current", false %}
+
+<h2>Current group members</h2>
+<div class="people">
+{% for p in current %}{% include person.html p=p %}{% endfor %}
+</div>
+
+<h2>Former group members</h2>
+<div class="people">
+{% for p in former %}{% include person.html p=p %}{% endfor %}
+</div>

@@ -1,0 +1,7 @@
+{% comment %}
+  Usage: {% include figure.html src="/assets/img/photo.jpg" caption="Some text. Markdown **works** here." %}
+{% endcomment %}
+<figure>
+  <img src="{{ include.src | relative_url }}" alt="{{ include.alt | default: include.caption | strip_html | escape }}" loading="lazy">
+  {% if include.caption %}<figcaption>{{ include.caption | markdownify | remove: '<p>' | remove: '</p>' }}</figcaption>{% endif %}
+</figure>

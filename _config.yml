@@ -1,0 +1,41 @@
+# Site-wide settings. You rarely need to touch this file.
+title: Erik Petigura
+tagline: Finding New Worlds
+description: >-
+  Erik Petigura is a professor of Physics and Astronomy at UCLA who studies
+  extrasolar planets and their host stars.
+url: https://www.erikpetigura.com
+
+# Top navigation, in order. Edit labels or add/remove items here.
+nav:
+  - { title: Research, url: /research/ }
+  - { title: Group, url: /group/ }
+  - { title: Blog, url: /blog/ }
+  - { title: CV + Publications, url: /files/petigura-cv.pdf }
+  - { title: About, url: /about-me/ }
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+feed:
+  path: blog-feed.xml
+
+defaults:
+  - scope: { path: "", type: posts }
+    values: { layout: post }
+  - scope: { path: "" }
+    values: { layout: page }
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - vendor
+  - .pages.yml

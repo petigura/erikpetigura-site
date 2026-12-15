@@ -1,0 +1,19 @@
+---
+title: Blog
+permalink: /blog/
+---
+<ul class="bloglist">
+{% for post in site.posts %}
+  {% assign thumb = post.content | split: 'src="' | slice: 1 | first | split: '"' | first %}
+  <li>
+    <a href="{{ post.url | relative_url }}">
+      {% if thumb %}<img src="{{ thumb }}" alt="" loading="lazy">{% endif %}
+      <div>
+        <time>{{ post.date | date: "%B %-d, %Y" }}</time>
+        <strong>{{ post.title }}</strong>
+        <span>{{ post.content | strip_html | normalize_whitespace | truncatewords: 32 }}</span>
+      </div>
+    </a>
+  </li>
+{% endfor %}
+</ul>

@@ -1,0 +1,50 @@
+# Configuration for Pages CMS (https://pagescms.org), an optional visual editor.
+media:
+  input: assets/img
+  output: /assets/img
+
+content:
+  - name: posts
+    label: Blog posts
+    type: collection
+    path: _posts
+    filename: "{year}-{month}-{day}-{primary}.md"
+    view:
+      fields: [title, date]
+      sort: [date]
+      default: { sort: date, order: desc }
+    fields:
+      - { name: title, label: Title, type: string, required: true }
+      - { name: date, label: Date, type: date, required: true }
+      - { name: permalink, label: "Old URL (leave blank for new posts)", type: string, hidden: true }
+      - { name: body, label: Body, type: rich-text }
+
+  - name: pages
+    label: Pages
+    type: collection
+    path: .
+    match: "*.md"
+    exclude: [README.md]
+    fields:
+      - { name: title, label: Title, type: string }
+      - { name: subtitle, label: Subtitle, type: string }
+      - { name: banner, label: Banner image, type: image }
+      - { name: permalink, label: URL, type: string, hidden: true }
+      - { name: layout, label: Layout, type: string, hidden: true }
+      - { name: portrait, label: Portrait, type: image, hidden: true }
+      - { name: body, label: Body, type: code, options: { language: markdown } }
+
+  - name: group
+    label: Group members
+    type: file
+    path: _data/group.yml
+    list: true
+    fields:
+      - { name: name, label: Name, type: string, required: true }
+      - { name: role, label: "Role and years", type: string }
+      - { name: current, label: Current member, type: boolean }
+      - { name: photo, label: Photo, type: image }
+      - { name: website, label: Website, type: string }
+      - { name: website_label, label: "Link text (default: Website)", type: string }
+      - { name: bio, label: Bio, type: text }
+

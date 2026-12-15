@@ -1,0 +1,39 @@
+---
+layout: default
+---
+<section class="hero" style="background-image:url('{{ page.banner | relative_url }}')">
+  <div class="hero-in">
+    <img class="portrait" src="{{ page.portrait | relative_url }}" alt="Portrait of Erik Petigura">
+    <div>
+      <h1>Erik Petigura</h1>
+      <p class="tag">{{ site.tagline }}</p>
+      <div class="lead">{{ content }}</div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <h2>Research</h2>
+  <div class="cards">
+    {% for r in site.data.research %}
+    <a class="card" href="{{ r.url | relative_url }}">
+      <img src="{{ r.image | relative_url }}" alt="" loading="lazy">
+      <strong>{{ r.title }}</strong>
+      <span>{{ r.summary }}</span>
+    </a>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="band alt">
+  <h2>From the blog</h2>
+  <ul class="posts">
+    {% for post in site.posts limit: 3 %}
+    <li>
+      <time>{{ post.date | date: "%b %-d, %Y" }}</time>
+      <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+    </li>
+    {% endfor %}
+  </ul>
+  <p><a class="more" href="{{ '/blog/' | relative_url }}">All posts &rarr;</a></p>
+</section>
