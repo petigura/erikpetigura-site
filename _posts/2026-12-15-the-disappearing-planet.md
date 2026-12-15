@@ -11,7 +11,7 @@ The planet is TOI-2535 b, a hot Jupiter about 1,000 light-years away that whips 
 
 <figure class="wide">
 <video src="/assets/video/toi2535-disappearing-act.mp4" poster="/assets/img/toi2535-poster.jpg" controls playsinline preload="metadata"></video>
-<figcaption>A TESS disappearing act. As the orbit of TOI-2535 b tilts, the planet's path creeps toward the edge of its star (top right) and the transits recorded by TESS get shorter and shallower (bottom right), until they vanish in 2026. The tug of an unseen companion makes both orbits wobble like spinning tops (left), so the transits turn on and off over the decades.</figcaption>
+<figcaption>A TESS disappearing act. As the orbit of TOI-2535 b tilts, the planet's path creeps toward the edge of its star (top right) and the transits recorded by TESS get shorter and shallower (bottom right), until they vanish in 2026. The tug of an unseen companion makes both orbits wobble like spinning tops (left), so the transits turn on and off over the decades. Credit: Samuel Yee.</figcaption>
 </figure>
 
 NASA's TESS mission finds planets by watching for the tiny dips in a star's brightness when a planet passes in front of it. These transits only happen if the star, the planet, and our line of sight are lined up just so. TESS came back to the TOI-2535 field many times between April 2019 and March 2026, and over the years, the transits got shorter and shallower: the planet was crossing closer and closer to the edge of the star. In 2026, they stopped altogether.
