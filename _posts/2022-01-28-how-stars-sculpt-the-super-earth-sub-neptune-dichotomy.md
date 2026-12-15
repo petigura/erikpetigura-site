@@ -1,6 +1,7 @@
 ---
 title: "How Stars Sculpt the Super-Earth / Sub-Neptune Dichotomy"
 date: 2022-01-28
+image: /assets/img/cover-bc4a52af7368.jpg
 permalink: /post/how-stars-sculpt-the-super-earth-sub-neptune-dichotomy
 ---
 

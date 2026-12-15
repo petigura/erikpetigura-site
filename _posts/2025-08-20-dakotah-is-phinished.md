@@ -1,6 +1,7 @@
 ---
 title: "Dakotah is PhinisheD!"
 date: 2025-08-20
+image: /assets/img/cover-5d649ea2e6ed.jpg
 permalink: /post/dakotah-is-phinished
 ---
 

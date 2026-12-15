@@ -1,6 +1,7 @@
 ---
 title: "Congrats, Luke!"
 date: 2023-07-25
+image: /assets/img/56d70a08df92.jpg
 permalink: /post/congrats-luke
 ---
 

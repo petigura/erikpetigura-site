@@ -1,6 +1,7 @@
 ---
 title: "On the Shoulders of Eratosthenes — A Silver Lining to Remote Instruction"
 date: 2020-09-28
+image: /assets/img/6d955a187265.jpg
 permalink: /post/on-the-shoulders-of-eratosthenes-an-unexpected-benefit-of-remote-instruction
 ---
 
@@ -19,6 +20,8 @@ I few weekends ago, I workshopped this lab with my parents and brother in Palo A
 
 I've attached a link to lab in case others are interested in trying it. It touches on a surprising number of cool concepts: the curvature/rotation of the Earth, latitude/longitude, solar vs. civil time, statistical vs. systematic errors, and the enigmatic [*analemma*](https://en.wikipedia.org/wiki/Analemma). Also, I think it's awesome that this is a lab where students need to be dispersed around the country/globe. *Here remote learning is a feature, not a bug*. It's great for any intro astronomy class, or for anyone who's looking for something fun to do over Zoom.
 
-* schematic of the experiment
-* vertical column = bedside lamp
-* measuring its height
+<div class="gallery">
+{% include figure.html src="/assets/img/6d955a187265.jpg" caption="Schematic of the experiment" %}
+{% include figure.html src="/assets/img/58861b6288a4.jpg" caption="Vertical column = bedside lamp" %}
+{% include figure.html src="/assets/img/8512922ea9e9.jpg" caption="Measuring its height" %}
+</div>

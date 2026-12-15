@@ -1,6 +1,7 @@
 ---
 title: "Measuring the Moon's Orbit – Another At Home Lab"
 date: 2021-03-09
+image: /assets/img/3dc6afb2d9fa.jpg
 permalink: /post/another-at-home-astro-lab-measuring-the-orbit-of-the-moon
 ---
 

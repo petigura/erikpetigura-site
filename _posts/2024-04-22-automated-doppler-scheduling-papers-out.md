@@ -1,6 +1,7 @@
 ---
 title: "Automated Doppler scheduling papers are out"
 date: 2024-04-22
+image: /assets/img/b572978b5dc9.gif
 permalink: /post/automated-doppler-scheduling-papers-out
 ---
 

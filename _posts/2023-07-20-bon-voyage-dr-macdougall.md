@@ -1,6 +1,7 @@
 ---
 title: "Bon Voyage, Dr. MacDougall!"
 date: 2023-07-20
+image: /assets/img/cover-8bbb41f0d1b5.jpg
 permalink: /post/bon-voyage-dr-macdougall
 ---
 

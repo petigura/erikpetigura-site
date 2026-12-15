@@ -4,10 +4,11 @@ permalink: /blog/
 ---
 <ul class="bloglist">
 {% for post in site.posts %}
-  {% assign thumb = post.content | split: 'src="' | slice: 1 | first | split: '"' | first %}
+  {% assign first_img = post.content | split: 'src="' | slice: 1 | first | split: '"' | first %}
+  {% assign thumb = post.image | default: first_img %}
   <li>
-    <a href="{{ post.url | relative_url }}">
-      {% if thumb %}<img src="{{ thumb }}" alt="" loading="lazy">{% endif %}
+    <a href="{{ post.url | relative_url }}"{% unless thumb %} class="noimg"{% endunless %}>
+      {% if thumb %}<img src="{{ thumb | relative_url }}" alt="" loading="lazy">{% endif %}
       <div>
         <time>{{ post.date | date: "%B %-d, %Y" }}</time>
         <strong>{{ post.title }}</strong>

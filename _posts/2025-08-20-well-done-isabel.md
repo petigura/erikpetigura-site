@@ -1,6 +1,7 @@
 ---
 title: "Well done, Isabel!"
 date: 2025-08-20
+image: /assets/img/cover-7857f01480a4.jpg
 permalink: /post/well-done-isabel
 ---
 

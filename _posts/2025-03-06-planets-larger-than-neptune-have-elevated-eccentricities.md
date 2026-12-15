@@ -1,6 +1,7 @@
 ---
 title: "Planets larger than Neptune have elevated eccentricities"
 date: 2025-03-06
+image: /assets/img/b0178f205cda.gif
 permalink: /post/planets-larger-than-neptune-have-elevated-eccentricities
 ---
 

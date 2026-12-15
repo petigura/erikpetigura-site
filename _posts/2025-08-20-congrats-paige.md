@@ -1,6 +1,7 @@
 ---
 title: "Congrats, Paige!"
 date: 2025-08-20
+image: /assets/img/cover-a53d735530b2.jpg
 permalink: /post/congrats-paige
 ---
 

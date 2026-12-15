@@ -1,6 +1,7 @@
 ---
 title: "A young progenitor for the most common planetary systems in the Galaxy"
 date: 2026-01-08
+image: /assets/img/e6c49b0e93b0.jpg
 permalink: /post/a-young-progenitor-for-the-most-common-planetary-systems-in-the-galaxy
 ---
 

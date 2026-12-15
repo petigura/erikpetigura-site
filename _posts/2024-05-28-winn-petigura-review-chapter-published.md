@@ -1,6 +1,7 @@
 ---
 title: "Winn & Petigura review chapter published"
 date: 2024-05-28
+image: /assets/img/cover-9a9e38e3ad2d.jpg
 permalink: /post/winn-petigura-review-chapter-published
 ---
 

@@ -1,6 +1,7 @@
 ---
 title: "A Deep Dive into the Fulton Gap"
 date: 2020-06-28
+image: /assets/img/913b2b64f0a8.jpg
 permalink: /post/a-deep-dive-into-the-fulton-gap
 ---
 
@@ -13,7 +14,6 @@ This was a major challenge during the prime [*Kepler­­*](https://www.nasa.gov/
 For me, one of the most personally rewarding projects of the last few years has been the California-*Kepler* Survey (CKS). Our team's goal was better understand the properties of some 1300 *Kepler* host stars (and hence the planets themselves) by analyzing stellar spectra we observed using the Keck telescope. For these stars, we managed to improve the measurements of stellar size from 40% to 10% errors. When we did this, a new feature emerged in the exoplanet population—a gap separating the population of rocky "super-Earths" and gaseous "sub-Neptunes." This feature is colloquially known as the [Fulton Gap](https://en.wikipedia.org/wiki/Fulton_gap) after [BJ Fulton](http://www.benjaminfulton.com/) who described it in a 2017 paper he led as part of the CKS project.
 
 ![](/assets/img/ce5716bfe945.png)
-
 *Figure from* [*Fulton et al. (2017)*](https://ui.adsabs.harvard.edu/abs/2017AJ....154..109F/abstract)*.*
 
 One of the most remarkable aspects of this discovery was that several groups predicted this feature theoretically before it was observed [[1](https://ui.adsabs.harvard.edu/abs/2013ApJ...775..105O/abstract),[2](https://ui.adsabs.harvard.edu/abs/2013ApJ...776....2L/abstract),[3](https://ui.adsabs.harvard.edu/abs/2014ApJ...795...65J/abstract),[4](https://ui.adsabs.harvard.edu/abs/2016ApJ...831..180C/abstract)]. These groups showed that X-ray and UV radiation, which stars produce copiously during their infancy, will tend to erode gaseous envelopes. This naturally herds planets into these two size groups. Since our discovery, other envelope sculpting mechanisms have been proposed [[5](https://ui.adsabs.harvard.edu/abs/2018MNRAS.476..759G/abstract)].
@@ -25,7 +25,6 @@ Since 2017, I've continued to wonder whether the Fulton Gap could be wider and/o
 The possibility that this feature could be even sharper grew more tantalizing in 2018 when [Vincent Van Eylen and collaborators](https://ui.adsabs.harvard.edu/abs/2018MNRAS.479.4786V/abstract) produced even more precise planet radii in a smaller sample of roughly 100 stars (~3% errors). The figure below shows the measured sizes of planets from the CKS sample (small points) and the asteroseismic sample (large points). The gap in the asteroseismic sample appears wider and more devoid of planets.
 
 ![Figure 2 from Van Eylen et al. (2018)](/assets/img/24c4db322aba.png)
-
 *Figure from* *Van Eylen et al. (2018)**.*
 
 Their extra precision was enabled by two factors. First, the host stars had exquisite radius measurements using a technique called [asteroseismology](https://en.wikipedia.org/wiki/Asteroseismology). Second, to perform the asteroseismic measurements *Kepler* observed these stars at faster cadence than most (1-min exposures instead of the typical 30-min), which enabled more precise measurements of *Rp/Rstar* (more on this later). Ideally, *Kepler* would observe all stars at short cadence, but data bandwidth limitations meant that only a small fraction of *Kepler* stars were observed in this way. Unfortunately, asteroseismic measurements are only available for ~5% of the *Kepler* planet hosts so we couldn't apply these techniques to the full CKS sample.
@@ -37,13 +36,11 @@ BJ and I teamed up to refine the CKS stellar sizes by incorporating *Gaia* measu
 On April 25, 2018, the date of the *Gaia* data release, we woke up at 3AM because we were so excited to see what this new data might reveal. In a few days, we reduced the stellar size uncertainties from 10% to 2% and recomputed the planet radii. To our slight disappointment, the sharpness of the gap did not change dramatically.
 
 ![](/assets/img/52d10a4753d4.jpg)
-
 *CKS planet sample before (left) and after (right) the incorporation of Gaia distances. The radius valley* ***is not*** *noticeably sharper in the second sample.*
 
 What accounts for the discrepancy between our view and the asteroseismic view? In [Fulton and Petigura (2018)](https://ui.adsabs.harvard.edu/abs/2018AJ....156..264F/abstract), F18 hereafter, we attributed these differences to differences in the host stars. Most of the CKS stars are between 0.8 and 1.2 solar-masses, while the Van Eylen et al. (2018) asteroseismic sample, V18 hereafter, included more massive stars of 1.0 to 1.4 solar-masses. Variations in the location or width of the gap with stellar mass could explain the different views. The figure below indicates that the gap moves toward larger planet sizes with increasing stellar mass.
 
 ![](/assets/img/4ee10622eaf1.jpg)
-
 *Figure from Fulton and Petigura (2018)*
 
 But that's not the full story.
@@ -61,7 +58,6 @@ This effect is known as [limb-darkening](https://en.wikipedia.org/wiki/Limb_dark
 Unfortunately, impact parameter *b,* which ranges from 0 (central) to 1 (grazing), is very challenging to measure for most *Kepler* planets. The uncertainty in *b* results in an uncertainty on *Rp/Rstar* because the two parameters are covariant, as the diagram below illustrates.
 
 ![](/assets/img/2d8712711dbe.png)
-
 *Transit 1 has a high impact parameter (b = 0.9). Transit 2 is central (b = 0.0), and we have selected Rp/Rstar and the velocity of the planet such that the two long-cadence light curves are in near-perfect agreement (top right). Note that sizes differ by ~20%. The differences between the two transits are more pronounced in short cadence data (lower right). Figure from Petigura (2020); sizes not to scale.*
 
 For most *Kepler* planets, we cannot tell the difference between Transit 1 and Transit 2, even though the planets differ in size by 20%—the same as the width of the radius gap! In principle, this degeneracy can be broken if the light curve is observed at short cadence, although this also requires data of exceptional quality. The high quality (low noise) and short cadence sampling of the asteroseismic sample allowed V18 to break this degeneracy and achieve such precise *Rp/Rstar.*
@@ -69,7 +65,6 @@ For most *Kepler* planets, we cannot tell the difference between Transit 1 and T
 For a typical CKS planet, we can't tell the difference from a high-*b* and a low-*b* transit from the light curve alone, so we must assume that they are equally likely. There is a standard statistical technique for characterizing the set of credible fits to the data called Markov Chain Monte Carlo or MCMC. Here's the set of credible *Rp/Rstar* and *b* values for one *Kepler* Object of Interest, KOI-85.03.
 
 ![](/assets/img/176e8b55b595.png)
-
 *Figure from Petigura (2020)*
 
 The blue region shows the range of credible *b* and *Rp/Rstar* values for KOI-85.03 based on the long cadence light curve. Impact parameter is only weakly constrained, and the constraints on *Rp/Rstar* must absorb this uncertainty. If *b* is actually between 0 and 0.7, then the uncertainty on *b* doesn't make a big difference in *Rp/Rstar.* But if the transit is indeed high-*b* then we will make a large error in *Rp/Rstar*. In the case of this transit, if *b* was actually 0.9, then the true *Rp/Rstar* should be 1.14% instead of our inferred value of 0.96±0.02. In other words, we would report a value for the planet radius that is 18% too small. If this planet was a sub-Neptune sitting on the upper edge of the Fulton Gap, it would spill into the gap. Because planetary systems should be randomly oriented with respect to the earth, we expect ~20% of the planets to have *b* = 0.8–1.0; thus ~20% of *Kepler* planets have radii that are underestimated by 10% to 20%. These act to fill in the gap.

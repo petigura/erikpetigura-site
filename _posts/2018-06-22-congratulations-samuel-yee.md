@@ -1,6 +1,7 @@
 ---
 title: "Congratulations Samuel Yee"
 date: 2018-06-22
+image: /assets/img/5568afa9b2b6.jpg
 permalink: /post/2018/06/23/congratulations-samuel-yee
 ---
 

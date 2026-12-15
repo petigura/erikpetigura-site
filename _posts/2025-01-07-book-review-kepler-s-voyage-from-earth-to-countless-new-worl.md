@@ -1,6 +1,7 @@
 ---
 title: "Book review: Kepler’s voyage from Earth to countless new worlds"
 date: 2025-01-07
+image: /assets/img/cover-e64b038763f0.jpg
 permalink: /post/book-review-kepler-s-voyage-from-earth-to-countless-new-worlds
 ---
 

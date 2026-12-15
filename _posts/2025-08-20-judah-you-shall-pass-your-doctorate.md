@@ -1,6 +1,7 @@
 ---
 title: "Judah, you shall pass (your doctorate)!"
 date: 2025-08-20
+image: /assets/img/14ebab33afbf.jpg
 permalink: /post/judah-you-shall-pass-your-doctorate
 ---
 
