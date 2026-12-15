@@ -20,4 +20,4 @@ Planets don't just disappear, of course. What we were seeing is the planet's orb
 
 There's a nice analogy closer to home. If the Moon's orbit around the Earth lined up perfectly with the Earth's orbit around the Sun, we'd get a solar eclipse every month. But the Moon's orbit is tilted by a few degrees, so most months the Moon passes just above or below the Sun, and eclipses are special. That tilt is a relic of the Moon's violent birth, when a large body collided with the early Earth. Orbital tilts, it turns out, are clues to history.
 
-You can read more in the [UCLA press release](https://newsroom.ucla.edu/releases/first-known-disappearing-planet-neighbor-wobble-like-top).
+You can read more in the [UCLA press release](https://newsroom.ucla.edu/releases/first-known-disappearing-planet-neighbor-wobble-like-top) and [the paper](https://arxiv.org/abs/2611.13343).
