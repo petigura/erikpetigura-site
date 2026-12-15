@@ -5,9 +5,9 @@ image: /assets/img/toi2535-thumb.gif
 permalink: /post/the-planet-that-disappeared-while-we-were-watching
 ---
 
-We tend to think of planetary orbits as clockwork. The Earth comes back to the same spot every 365.25 days, and astronomers can predict eclipses centuries in advance. Most of the transiting planets I've studied behave the same way: once you've measured the orbital period, you can tell your telescope exactly when to look. So it was a real surprise when one of the planets we were following simply stopped showing up.
+We tend to think of planetary orbits as clockwork. The Earth comes back to the same spot every 365.25 days, and astronomers can predict eclipses centuries in advance. Most of the transiting planets I've studied behave the same way: once you've measured the orbital period, you know exactly when it will return. So it was a real surprise when one of the planets we were following simply stopped showing up.
 
-The planet is TOI-2535 b, a hot Jupiter about 1,000 light-years away that whips around its star every 8.25 days. That's ten times faster than Mercury goes around the Sun. My postdoc [Sam Yee](/group/) led our study of the system, which was just published in *Astrophysical Journal Letters*. Sam first worked with me as an undergraduate at Caltech, so it's been a special treat to have him back in the group and working on a system this strange.
+The planet is TOI-2535 b, a hot Jupiter about 1,000 light-years away that whips around its star every 8.25 days. That's ten times faster than Mercury goes around the Sun. [Sam Yee](/group/), a postdoc working in my group, led our study of the system, which was just published in *Astrophysical Journal Letters*.
 
 <figure class="wide">
 <video src="/assets/video/toi2535-disappearing-act.mp4" poster="/assets/img/toi2535-poster.jpg" controls playsinline preload="metadata"></video>
@@ -25,5 +25,3 @@ Planets don't just disappear, of course. What we were seeing is the planet's orb
 TOI-2535 b doesn't fit neatly into either picture. It has a massive close neighbor, which suggests the gentle, disk-driven route. But the orbits are clearly tilted relative to each other, so something must have stirred the system up along the way. As Sam put it, we may be seeing a formation channel that doesn't happen very often but is very interesting.
 
 **What's next.** TOI-2535 b won't transit again for another 30 to 50 years. Its hidden neighbor may tilt into view much sooner, and we'll be watching for it. In the meantime, the system is a good reminder that the sky is less like clockwork than we sometimes assume, and that it pays to keep looking at the same stars year after year.
-
-You can read more in the [UCLA press release](https://newsroom.ucla.edu/releases/first-known-disappearing-planet-neighbor-wobble-like-top).
