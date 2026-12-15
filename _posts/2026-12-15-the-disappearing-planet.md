@@ -1,7 +1,7 @@
 ---
 title: "The planet that disappeared while we were watching"
 date: 2026-12-15
-image: /assets/img/hot-jupiters-nasa-esa.jpg
+image: /assets/img/toi2535-thumb.gif
 permalink: /post/the-planet-that-disappeared-while-we-were-watching
 ---
 
@@ -9,8 +9,10 @@ We tend to think of planetary orbits as clockwork. The Earth comes back to the s
 
 The planet is TOI-2535 b, a hot Jupiter about 1,000 light-years away that whips around its star every 8.25 days. That's ten times faster than Mercury goes around the Sun. My postdoc [Sam Yee](/group/) led our study of the system, which was just published in *Astrophysical Journal Letters*. Sam first worked with me as an undergraduate at Caltech, so it's been a special treat to have him back in the group and working on a system this strange.
 
-![Artist's impression of ten hot Jupiters studied with the Hubble and Spitzer space telescopes. Credit: NASA/ESA.](/assets/img/hot-jupiters-nasa-esa.jpg)
-*Artist's impression of ten hot Jupiters studied with the Hubble and Spitzer space telescopes. Credit: NASA/ESA.*
+<figure class="wide">
+<video src="/assets/video/toi2535-disappearing-act.mp4" poster="/assets/img/toi2535-poster.jpg" controls playsinline preload="metadata"></video>
+<figcaption>A TESS disappearing act. As the orbit of TOI-2535 b tilts, the planet's path creeps toward the edge of its star (top right) and the transits recorded by TESS get shorter and shallower (bottom right), until they vanish in 2026. The tug of an unseen companion makes both orbits wobble like spinning tops (left), so the transits turn on and off over the decades.</figcaption>
+</figure>
 
 **Watching a planet vanish.** NASA's TESS mission finds planets by watching for the tiny dips in a star's brightness when a planet passes in front of it. These transits only happen if the star, the planet, and our line of sight are lined up just so. TESS came back to the TOI-2535 field many times between April 2019 and March 2026, and that long baseline is what let us see something odd. The transits didn't keep a regular schedule. Some came up to six hours early or late. And over the years, the transits got shorter and shallower: the planet was crossing closer and closer to the edge of the star. In 2026, they stopped altogether.
 
