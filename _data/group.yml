@@ -4,7 +4,7 @@
 # The bio can be several lines; keep it indented under "bio: >-".
 
 - name: Jack Lubin
-  role: UCLA postdoc 2023 –
+  role: UCLA postdoc 2023 – 2026
   current: false
   photo: /assets/img/28d7cd264c47.jpg
   website: https://jluby127.github.io
@@ -13,7 +13,7 @@
     techniques and writing accompanying software for better disentangling stellar activity
     signals from planetary signals in RV data sets. He likes working on large populations to
     uncover trends, but also really enjoys diving deep into a single system at a time to reveal
-    details. Now at UCLA, he is driven by the question: how common are planetary systems that
+    details. He is driven by the question: how common are planetary systems that
     look like our own Solar System in terms of their overall architecture (planet sizes,
     separations, stellar obliquities, and more) as well as their formation/evolution/dynamical
     histories.
@@ -44,7 +44,7 @@
     the upcoming ARIEL survey.
 
 - name: Isabel Angelo
-  role: UCLA graduate student 2020 –
+  role: UCLA graduate student 2020 – 2025
   current: false
   photo: /assets/img/06c811474ee0.jpg
   bio: >-
@@ -55,7 +55,7 @@
     with more than one host star.
 
 - name: Paige Entrican
-  role: UCLA undergraduate 2022 –
+  role: UCLA undergraduate 2022 – 2025
   current: false
   photo: /assets/img/405e59ec3fb4.jpg
   bio: >-
@@ -66,7 +66,7 @@
     populations of transiting planets.
 
 - name: Dakotah Tyler
-  role: UCLA graduate student 2020 –
+  role: UCLA graduate student 2020 – 2025
   current: false
   photo: /assets/img/e90641a12758.jpg
   website: http://www.dakotahtyler.com
@@ -82,7 +82,7 @@
     astrophysical concepts accessible and exciting to the public.
 
 - name: Gregory Gilbert
-  role: UCLA postdoc 2021 –
+  role: UCLA postdoc 2021 – 2025
   current: false
   photo: /assets/img/e503ffaec0fb.jpg
   bio: >-
@@ -132,7 +132,7 @@
     instrument. Mason graduated in 2023 and went on to work in data science at Google.
 
 - name: Judah Van Zandt
-  role: UCLA graduate student 2019 –
+  role: UCLA graduate student 2019 – 2025
   current: false
   photo: /assets/img/1e003cc008c3.jpg
   website: https://judahvanzandt.webflow.io/
