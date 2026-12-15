@@ -1,8 +1,8 @@
 ---
-title: "The planet that disappeared while we were watching"
+title: "The disappearing planet"
 date: 2026-12-15
 image: /assets/img/toi2535-thumb.gif
-permalink: /post/the-planet-that-disappeared-while-we-were-watching
+permalink: /post/the-disappearing-planet
 ---
 
 We tend to think of planetary orbits as clockwork. The Earth comes back to the same spot every 365.25 days, and astronomers can predict eclipses centuries in advance. Most of the transiting planets I've studied behave the same way: once you've measured the orbital period, you know exactly when it will return. So it was a real surprise when one of the planets we were following simply stopped showing up.
