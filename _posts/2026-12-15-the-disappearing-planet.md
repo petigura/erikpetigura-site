@@ -19,3 +19,5 @@ NASA's TESS mission finds planets by watching for the tiny dips in a star's brig
 Planets don't just disappear, of course. What we were seeing is the planet's orbit tilting out of our line of sight. Another planet in the system is tugging on this planet, causing its orbit to precess like a spinning top. As the wobble carries TOI-2535 b's orbit out of alignment with us, the planet stops crossing the face of its star. We know of a few other systems where planets nudge each other's orbits around, but this is the most extreme case we've seen.
 
 There's a nice analogy closer to home. If the Moon's orbit around the Earth lined up perfectly with the Earth's orbit around the Sun, we'd get a solar eclipse every month. But the Moon's orbit is tilted by a few degrees, so most months the Moon passes just above or below the Sun, and eclipses are special. That tilt is a relic of the Moon's violent birth, when a large body collided with the early Earth. Orbital tilts, it turns out, are clues to history.
+
+You can read more in the [UCLA press release](https://newsroom.ucla.edu/releases/first-known-disappearing-planet-neighbor-wobble-like-top).
