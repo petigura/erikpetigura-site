@@ -26,3 +26,6 @@ I workshopped this lab over a month and experienced significant losses due to ov
 Overall, I'm excited that the students will have a challenging hands-on lab that touches on a range of topics from astrometry, to non-linear optimization, to lunar nodal regression. They may also develop newfound appreciation for what [Tycho Brahe](https://en.wikipedia.org/wiki/Tycho_Brahe) achieved *before* the invention of the telescope. His measurements of planetary positions, good to about an arcminute, paved the way for Kepler's Law's planetary motion, and a complete revolution in astronomy.
 
 If you're an instructor, please feel free to use/adapt this lab. I've attached the manual. Upon request, I can provide jupyter notebooks with useful code to guide students and a completed lab.
+
+- [Lab manual: Orbit of the Moon](/files/A180-Lab_Moon-Orbit.pdf) (PDF, 750 KB)
+- [Lab manual: Circumference of the Earth](/files/A180-Lab_Earth-Circumference.pdf) (PDF, 11 MB)
