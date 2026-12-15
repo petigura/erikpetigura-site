@@ -18,8 +18,7 @@ But a key challenge is that most planets we know about orbit mature stars that a
 I was thrilled when my colleague Trevor David discovered a system of four planets transiting the 20 million-year-old Sun-like star, V1298 Tau. The Sun is about halfway through its 10-billion-year lifespan, so in human terms, V1298 Tau is like a ten-week-old infant. The plot below shows the discovery data from NASA's K2 mission and shows why it's so hard to find planets around young stars.
 
 ![Figure adapted from David, Petigura, Luger et al. (2019).](/assets/img/f96b82b4cdbb.png)
-
-Figure adapted from [David, Petigura, Luger et al. (2019)](https://ui.adsabs.harvard.edu/abs/2019ApJ...885L..12D/abstract).
+*Figure adapted from [David, Petigura, Luger et al. (2019)](https://ui.adsabs.harvard.edu/abs/2019ApJ...885L..12D/abstract).*
 
 The star itself changes in brightness by ~0.5% due to larger starspots rotating in and out of view and stellar flares (explosions on the star's surface). Amazingly, Trevor spotted by eye the transits of four separate planets. Each is between 5 and 10 times Earth’s size (Saturn is 9.4 times Earth’s size) and the inner three have orbital periods of 8, 12, or 24 days. We only caught one transit of planet 'e' in the K2 data, so we just had a lower limit on the period (more on this planet later).
 
@@ -29,13 +28,13 @@ So between 2019 and 2025 our team, led by John Livingston, embarked on a campaig
 
 One particular challenge was planet e. How can you observe another transit if you don't know its period? We basically made an educated guess that planet e was also in a near-resonance with planet b (period = 24 days). A 2:1 period ratio seemed reasonable, and John proposed trying to catch it using a ground-based telescope. This seemed like a pretty wild idea to me. The transit lasts around 6 hours and from most sites, we would only have 6–8 hours to observe the star, depending on the weather. This was 6 hours out of 48 days, so if we were off by even ~1% of the orbit, we would miss it entirely. I figured we'd need to try half a dozen times just to rule out the 48 day period as an option. Just scheduling all these observations could take over a year. John went for it anyway... and got it on the first try! When John sent me and Trevor this Slack message, I nearly fell out of my chair.
 
-![Planet e is recovered! ](/assets/img/bdd585c1ae06.png)
-*Planet e is recovered! *
+![Planet e is recovered!](/assets/img/bdd585c1ae06.png)
+*Planet e is recovered!*
 
 Once we had assembled nine years of transit observations, we had enough data to constrain the masses of these planets. The plots below show the *transit-timing variations* (TTVs) of the four V1298 Tau planets. If the planets had perfectly regular periods, the points would fall on a flat line. Instead, we see the transits arrive either early or late as they tug on one another due to gravity.
 
-![Transit-timing variations for the V1298 Tau planets. Figure adapted from Livingston, Petigura, David et al. 2026. ](/assets/img/862dc09c4a0b.png)
-*Transit-timing variations for the V1298 Tau planets. Figure adapted from Livingston, Petigura, David et al. 2026. *
+![Transit-timing variations for the V1298 Tau planets. Figure adapted from Livingston, Petigura, David et al. 2026.](/assets/img/862dc09c4a0b.png)
+*Transit-timing variations for the V1298 Tau planets. Figure adapted from Livingston, Petigura, David et al. 2026.*
 
 We then "inverted" this dataset to constrain the planet masses and the shapes of their orbits. I used an analytic theory developed by David Nesvorný to show that masses were indeed low (less than Neptune). But extracting all the information in the dataset involved using an *N-*body code developed by Kento Masuda that leverages automatic differentiation, a tool central to the training of AI models. In the end, we found the planets had masses of between 5-15 Earth masses and densities similar to Styrofoam. Saturn is the least dense planet in our solar system and has a density around that of water.
 
@@ -47,7 +46,6 @@ What this means is that these planets really are the precursors to super-Earths 
 After a billion years or so, these planets will have joined the population of super-Earths and sub-Neptunes that the universe produces in such abundance. With precise masses, radii, and ages, the planets provide valuable benchmarks for how planets evolve with time. I'm reminded of the famous [Lucy fossil](https://en.wikipedia.org/wiki/Lucy_(hominid)), one of our hominid ancestors that lived 3 million years ago and was one of the key 'missing links' between apes and humans. Or the [Tiktaalik fossil](https://en.wikipedia.org/wiki/Tiktaalik), which revealed a transitional animal between fish and amphibians that lived 375 million years ago.
 
 ![Tiktaalik roseae. Credit: Zina Deretsky, NSF.](/assets/img/723e456bd845.jpg)
-
 *Tiktaalik roseae. Credit: Zina Deretsky, NSF.*
 
 What's next? For the V1298 Tau system, there is much more we can learn. I'm excited to see what molecules JWST can detect in the planets' atmospheres, which point to where and how they formed in their star's protoplanetary disk. More broadly, I'm looking forward to the prospect of finding more planets around stars of all ages to build a more complete picture of how planets form.

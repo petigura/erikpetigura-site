@@ -80,7 +80,7 @@ h3 { font-size: 20px; font-weight: 700; margin: 0 0 .2em; }
 .prose .cards { margin-top: 8px; }
 figure { margin: 2em 0; }
 figure img + img { margin-top: 8px; }
-figcaption, .note, .prose p > em:only-child { display: block; font-family: var(--head); font-size: 15px; line-height: 1.5; color: var(--muted); font-style: normal; margin-top: 8px; }
+figcaption, .note, .prose p > em:only-child, .prose p > img + em { display: block; font-family: var(--head); font-size: 15px; line-height: 1.5; color: var(--muted); font-style: italic; margin-top: 8px; }
 .prose p > img { margin: 1.5em auto .4em; border-radius: 6px; }
 
 /* Galleries scroll sideways */
