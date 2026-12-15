@@ -5,6 +5,9 @@ description: >-
   Erik Petigura is a professor of Physics and Astronomy at UCLA who studies
   extrasolar planets and their host stars.
 url: https://www.erikpetigura.com
+# The site lives at the root of the domain. Keep this empty, or GitHub Pages may
+# prefix every link with the repository name.
+baseurl: ""
 
 # Top navigation, in order. Edit labels or add/remove items here.
 nav:
